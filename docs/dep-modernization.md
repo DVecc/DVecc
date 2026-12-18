@@ -5,7 +5,7 @@
 
 ## Migrating WACS from Classic ASP
 
-At the Florida Department of Environmental Protection, I migrated most of the [WACS application](https://prodapps.dep.state.fl.us/www-wacs/) from Classic ASP to PHP/CodeIgniter MVC. I estimate that I translated roughly 80–90% of the application.
+At the Florida Department of Environmental Protection, I migrated reporting workflows in the [WACS application](https://prodapps.dep.state.fl.us/www-wacs/) from Classic ASP to PHP using CodeIgniter MVC.
 
 WACS includes solid waste facility reports and reference information. The [Solid Waste Facility Inventory Report](https://prodapps.dep.state.fl.us/www-wacs/Solidwastedatasystem/facilityinventoryreport) is one example: users can search for facilities or build reports using district, county and facility-class criteria. The application also offers browser and Excel output with selectable report columns.
 
@@ -14,8 +14,6 @@ My job was to understand the existing ASP behavior and carry it over to the new 
 I compared the migrated reports directly against the ASP results. I checked them visually and exported results to Excel for data diffs. That helped me check both how the reports looked and whether they returned the expected data.
 
 I also worked on PL/SQL stored procedures supporting daily database loads, error reports and email notifications.
-
-The migrated pages felt substantially faster, but I did not collect formal before-and-after benchmarks. The 80–90% figure is my estimate of the migration scope, not a measured code or feature count.
 
 ## Maintaining DEP Cleanup Sites
 
