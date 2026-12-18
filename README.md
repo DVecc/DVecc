@@ -14,7 +14,7 @@ I'm a Florida-based software engineer with over two years of professional experi
 
 PHP • SQL • PL/SQL • CodeIgniter MVC • Java • Spring • JavaScript
 
-- Migrated most of the WACS application from Classic ASP to PHP using CodeIgniter MVC.
+- Migrated WACS reporting workflows from Classic ASP to PHP using CodeIgniter MVC.
 - Built configurable reports with dynamic SQL filters, parameterized queries, server-side validation, and user-selectable columns.
 - Verified migrated reports against the original ASP output by comparing the pages and checking Excel exports for data differences.
 - Fixed exception handling in a 2,000+ line PL/SQL package so a single email-field error would no longer stop the remaining notifications.
