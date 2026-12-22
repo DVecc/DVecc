@@ -6,7 +6,7 @@ I spent over two years at the Florida Department of Environmental Protection mov
 
 **Seeking backend, application modernization, and SaaS engineering roles.**
 
-I’m based in Florida and open to on-site or hybrid work here, as well as remote roles anywhere in the U.S. I’m also open to relocating if the role includes relocation assistance.
+I’m based in Florida and open to on-site or hybrid roles here and remote work across the U.S. I’d also consider a move with relocation assistance.
 
 [Portfolio](https://dvecc.github.io/) · [Interactive demo](https://dvecc-memory-timeline.onrender.com/) · [LinkedIn](https://linkedin.com/in/dvecc)
 
