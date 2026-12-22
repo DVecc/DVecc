@@ -6,6 +6,8 @@ I'm a Florida-based software engineer with over two years of professional experi
 
 **Open to remote backend, application modernization, and SaaS engineering roles in the United States.**
 
+[Portfolio](https://dvecc.github.io/) · [Interactive demo](https://dvecc-memory-timeline.onrender.com/) · [LinkedIn](https://linkedin.com/in/dvecc)
+
 ## Professional Experience
 
 ### Florida Department of Environmental Protection
