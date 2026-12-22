@@ -33,7 +33,7 @@ A local-first photo journal with a searchable REST API and server-side image pro
 - Built paginated search and saved photo and journal edits in a single SQLite transaction.
 - Rejected stale updates with HTTP 409 and preserved existing entries during a schema migration.
 - Validated uploads, generated WebP thumbnails and stripped GPS metadata.
-- Added API regression tests and a read-only demo with fictional data.
+- Added API regression tests and an interactive demo with isolated, temporary SQLite sessions.
 
 [Live demo](https://dvecc-memory-timeline.onrender.com) · [Source and local demo](https://github.com/DVecc/memory-timeline#run-the-sample-demo) · [Architecture](https://github.com/DVecc/memory-timeline/blob/HEAD/docs/architecture.md) · [API reference](https://github.com/DVecc/memory-timeline/blob/HEAD/docs/api.md) · [Tests](https://github.com/DVecc/memory-timeline/blob/HEAD/docs/verification.md)
 
