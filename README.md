@@ -63,4 +63,4 @@ An interactive 3D scene with a movable camera and switchable projections.
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/dvecc) · [Email](mailto:vincent.delvecchio@dvecc.simplelogin.com)
+[LinkedIn](https://linkedin.com/in/dvecc) · [Email](mailto:vincentdelvecchio@dvecc.simplelogin.com)
