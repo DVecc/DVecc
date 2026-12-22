@@ -4,7 +4,9 @@
 
 I'm a Florida-based software engineer with over two years of professional experience modernizing legacy web applications, building database-driven reporting systems, and maintaining production applications at the Florida Department of Environmental Protection.
 
-**Open to remote backend, application modernization, and SaaS engineering roles in the United States.**
+**Seeking backend, application modernization, and SaaS engineering roles.**
+
+Open to on-site and hybrid roles in Florida, remote roles across the U.S., and relocation with employer-paid moving expenses.**
 
 [Portfolio](https://dvecc.github.io/) · [Interactive demo](https://dvecc-memory-timeline.onrender.com/) · [LinkedIn](https://linkedin.com/in/dvecc)
 
