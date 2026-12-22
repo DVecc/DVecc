@@ -35,7 +35,7 @@ A local-first photo journal with a searchable REST API and server-side image pro
 - Validated uploads, generated WebP thumbnails and stripped GPS metadata.
 - Added API regression tests and a read-only demo with fictional data.
 
-[Source and local demo](https://github.com/DVecc/memory-timeline#run-the-sample-demo) · [Architecture](https://github.com/DVecc/memory-timeline/blob/HEAD/docs/architecture.md) · [API reference](https://github.com/DVecc/memory-timeline/blob/HEAD/docs/api.md) · [Tests](https://github.com/DVecc/memory-timeline/blob/HEAD/docs/verification.md)
+[Live demo](https://dvecc-memory-timeline.onrender.com) · [Source and local demo](https://github.com/DVecc/memory-timeline#run-the-sample-demo) · [Architecture](https://github.com/DVecc/memory-timeline/blob/HEAD/docs/architecture.md) · [API reference](https://github.com/DVecc/memory-timeline/blob/HEAD/docs/api.md) · [Tests](https://github.com/DVecc/memory-timeline/blob/HEAD/docs/verification.md)
 
 ### CHIP-8 Emulator — C++17 / Vulkan
 
