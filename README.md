@@ -2,11 +2,11 @@
 
 **Backend Software Engineer | PHP • SQL • Legacy Modernization**
 
-I'm a Florida-based software engineer with over two years of professional experience modernizing legacy web applications, building database-driven reporting systems, and maintaining production applications at the Florida Department of Environmental Protection.
+I spent over two years at the Florida Department of Environmental Protection moving reports from Classic ASP to PHP, writing SQL and maintaining production applications.
 
 **Seeking backend, application modernization, and SaaS engineering roles.**
 
-Open to on-site and hybrid roles in Florida, remote roles across the U.S., and relocation with employer-paid moving expenses.**
+I’m based in Florida and open to on-site or hybrid work here, as well as remote roles anywhere in the U.S. I’m also open to relocating if the role includes relocation assistance.
 
 [Portfolio](https://dvecc.github.io/) · [Interactive demo](https://dvecc-memory-timeline.onrender.com/) · [LinkedIn](https://linkedin.com/in/dvecc)
 
