@@ -26,16 +26,16 @@ PHP • SQL • PL/SQL • CodeIgniter MVC • Java • Spring • JavaScript
 
 ## Selected Projects
 
-### Memory Timeline — Node.js / Express / SQLite
+### Memory Timeline — Node.js / Express / SQLite / Sharp
 
-A local-first photo management application with a REST API, persistent storage, and server-side image processing.
+A local-first photo journal with a searchable REST API and server-side image processing.
 
-- Built API endpoints for creating, retrieving, and deleting memories.
-- Added multipart photo uploads, image optimization, thumbnail generation, and metadata removal.
-- Migrated the SQLite schema to support photos while preserving existing text entries.
-- Included automated API regression tests and a read-only demo mode with fictional data.
+- Built paginated search and saved photo and journal edits in a single SQLite transaction.
+- Rejected stale updates with HTTP 409 and preserved existing entries during a schema migration.
+- Validated uploads, generated WebP thumbnails and stripped GPS metadata.
+- Added API regression tests and a read-only demo with fictional data.
 
-[Source and setup instructions](https://github.com/DVecc/memory-timeline)
+[Source and local demo](https://github.com/DVecc/memory-timeline#run-the-sample-demo) · [Architecture](https://github.com/DVecc/memory-timeline/blob/HEAD/docs/architecture.md) · [API reference](https://github.com/DVecc/memory-timeline/blob/HEAD/docs/api.md) · [Tests](https://github.com/DVecc/memory-timeline/blob/HEAD/docs/verification.md)
 
 ### CHIP-8 Emulator — C++17 / Vulkan
 
